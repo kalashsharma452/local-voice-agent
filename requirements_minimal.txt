@@ -1,0 +1,10 @@
+openai-whisper
+chatterbox-tts
+langchain
+rich
+sounddevice
+pyaudio
+speechrecognition
+nltk
+torch
+numpy
